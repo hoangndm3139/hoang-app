@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864276809051",
+    "project_id": "edoosmart-4ad83",
+    "storage_bucket": "edoosmart-4ad83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864276809051:android:6c2adede7caf6f6e76c67e",
+        "android_client_info": {
+          "package_name": "com.edoosmart.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQrcK7b_hA0RMz53YsUruIAffoPledb0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
